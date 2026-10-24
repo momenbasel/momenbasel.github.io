@@ -19,39 +19,46 @@ p { color: var(--muted); }
 .site-header nav { display: flex; gap: 30px; }
 .site-header nav a { font-family: var(--mono); font-size: 12px; color: var(--muted); padding-block: 12px; }
 .site-header nav a:hover { color: var(--text); }
-.intro { padding-block: 56px 52px; }
+.intro { padding-block: 48px 42px; }
 .intro-heading { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-bottom: 26px; }
 h1 { font-family: Cormorant, Georgia, serif; font-style: italic; font-size: clamp(64px, 8vw, 104px); font-weight: 400; line-height: 1.12; letter-spacing: -.045em; padding-bottom: 8px; }
 .avatar { width: 64px; height: 64px; object-fit: cover; border-radius: 50%; filter: grayscale(1); border: 1px solid var(--rule); flex-shrink: 0; }
 .intro-bio { color: #d6d3cb; max-width: 620px; font-size: 21px; line-height: 1.6; letter-spacing: -.015em; }
-.intro-note { font-size: 16px; margin-top: 12px; }
+.intro-note { font-size: 14px; margin-top: 18px; }
+.intro-note a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+.intro-note a:hover { color: var(--text); }
 .intro-links { display: flex; flex-wrap: wrap; gap: 28px; margin-top: 24px; }
-.intro-links a, .inline-link { font-family: var(--mono); font-size: 12px; color: var(--accent); padding-block: 10px; text-decoration: underline; text-decoration-color: #61543e; text-underline-offset: 6px; text-decoration-thickness: 1px; }
-.intro-links a:hover, .inline-link:hover { color: var(--text); text-decoration-color: currentColor; }
-.intro-links span, .inline-link span, .section-link span { margin-left: 6px; }
+.intro-links a, .project-links a { font-family: var(--mono); font-size: 12px; color: var(--accent); padding-block: 10px; text-decoration: underline; text-decoration-color: #61543e; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.intro-links a:hover, .project-links a:hover { color: var(--text); text-decoration-color: currentColor; }
+.intro-links span, .project-links span, .section-link span { margin-left: 6px; }
 .section { border-top: 1px solid var(--rule); padding-block: 42px 48px; }
 .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 24px; margin-bottom: 16px; }
 h2 { font-family: var(--mono); font-size: 12px; font-weight: 400; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); line-height: 1.6; }
 .section-link { font-family: var(--mono); font-size: 11px; color: var(--muted); padding-block: 10px; }
 .section-link:hover { text-decoration: underline; text-underline-offset: 5px; }
+.featured-project { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 36px; align-items: center; padding-block: 24px 32px; }
+.featured-project + .featured-project { border-top: 1px solid var(--rule); padding-top: 32px; }
+.featured-project h3 { font-family: var(--mono); font-size: 25px; font-weight: 400; letter-spacing: -.04em; }
+.featured-summary { color: var(--text); font-size: 18px; line-height: 1.5; margin-top: 12px; }
+.project-detail { font-size: 14px; line-height: 1.65; margin-top: 10px; }
+.project-links { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 12px; }
+.project-links a { font-size: 11px; }
+.project-preview { display: block; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; cursor: zoom-in; }
+.project-preview img { display: block; width: 100%; height: auto; }
+.project-preview:hover { border-color: var(--accent); }
+.index-heading { font-family: var(--mono); font-size: 11px; color: var(--accent); margin-top: 12px; padding-top: 28px; border-top: 1px solid var(--rule); margin-bottom: 12px; }
 .project-list { display: grid; gap: 0; }
-.project { display: block; padding-block: 15px; }
-.project-title { display: flex; align-items: baseline; gap: 16px; }
+.project { display: grid; grid-template-columns: 184px minmax(0, 1fr) 16px; gap: 20px; align-items: baseline; padding-block: 12px; }
+.project-title { display: flex; align-items: baseline; gap: 12px; }
 h3 { color: var(--text); font-size: 20px; font-weight: 500; line-height: 1.4; letter-spacing: -.015em; }
-.project h3 { font-family: var(--mono); font-size: 17px; font-weight: 400; }
+.project h3 { font-family: var(--mono); font-size: 15px; font-weight: 400; }
 .leader { flex: 1; border-bottom: 1px dotted #3c3932; min-width: 12px; }
-.project-kind { font-family: var(--mono); font-size: 11px; color: var(--muted); min-width: 70px; text-align: right; }
 .external { font-family: Arial, sans-serif; font-size: 19px; color: var(--accent); }
-.project p { max-width: 620px; font-size: 15px; line-height: 1.65; margin-top: 7px; }
+.project p { font-size: 14px; line-height: 1.5; }
 .project:hover h3 { color: var(--accent); }
 .project:hover .leader { border-color: #84704a; }
-.consultancy { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 28px; padding-block: 42px; }
-.consultancy h2 { padding-top: 4px; }
-.consultancy-copy p { font-size: 16px; line-height: 1.75; }
-.inline-link { display: inline-block; margin-top: 12px; }
-.writing-list { display: grid; gap: 24px; padding-top: 8px; }
-.writing-item { display: grid; grid-template-columns: 118px minmax(0, 1fr) 16px; gap: 20px; align-items: baseline; padding-block: 8px; }
-.writing-type { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.writing-list { display: grid; gap: 18px; padding-top: 8px; }
+.writing-item { display: grid; grid-template-columns: minmax(0, 1fr) 16px; gap: 20px; align-items: baseline; padding-block: 8px; }
 .writing-item h3 { font-size: 18px; font-weight: 400; }
 .writing-item:hover h3 { color: var(--accent); }
 .writing-item p { font-size: 14px; line-height: 1.65; margin-top: 6px; }
@@ -67,28 +74,32 @@ h3 { color: var(--text); font-size: 20px; font-weight: 500; line-height: 1.4; le
   .page { padding-inline: 28px; }
   .site-header { min-height: 80px; }
   .site-header nav { gap: 24px; }
-  .intro { padding-block: 34px 42px; }
-  .intro-heading { margin-bottom: 20px; gap: 18px; }
+  .intro { padding-block: 20px 28px; }
+  .intro-heading { margin-bottom: 16px; gap: 18px; }
   h1 { font-size: clamp(48px, 9vw, 70px); letter-spacing: -.04em; }
   .avatar { width: 48px; height: 48px; }
   .intro-bio { font-size: 18px; }
-  .intro-note { font-size: 15px; }
+  .intro-note { font-size: 14px; margin-top: 14px; }
   .intro-links { gap: 26px; margin-top: 20px; }
-  .section { padding-block: 32px 36px; }
+  .section { padding-block: 28px 30px; }
   .section-heading { margin-bottom: 12px; gap: 12px; }
   .section-link { font-size: 10px; }
-  .project { padding-block: 14px; }
+  .featured-project { grid-template-columns: 1fr; gap: 16px; padding-block: 16px 24px; }
+  .featured-project + .featured-project { padding-top: 24px; }
+  .featured-project h3 { font-size: 24px; }
+  .featured-summary { font-size: 17px; margin-top: 8px; }
+  .project-detail { font-size: 14px; margin-top: 8px; }
+  .project-links { margin-top: 6px; gap: 22px; }
+  .index-heading { margin-top: 0; padding-top: 24px; }
+  .project { grid-template-columns: minmax(0, 1fr) 16px; gap: 4px 16px; padding-block: 8px; }
   .project-title { gap: 12px; }
-  .project h3 { font-size: 16px; }
-  .project p { font-size: 14px; }
-  .project-kind { font-size: 10px; min-width: 54px; }
-  .consultancy { grid-template-columns: 1fr; gap: 16px; }
-  .consultancy-copy p { font-size: 15px; }
+  .project h3 { font-size: 15px; }
+  .project > .external { grid-column: 2; grid-row: 1 / 3; align-self: center; }
+  .project p { grid-column: 1; font-size: 14px; }
   .writing-item { grid-template-columns: minmax(0, 1fr) 18px; gap: 7px 16px; }
-  .writing-type { grid-column: 1 / -1; font-size: 10px; }
   .writing-item h3 { font-size: 17px; }
   .writing-item p { font-size: 14px; }
-  .writing-list { gap: 22px; padding-top: 18px; }
+  .writing-list { gap: 14px; padding-top: 6px; }
   .contact p { font-size: 14px; }
   .email-link { font-size: clamp(26px, 6.3vw, 38px); }
   .email-link span { font-size: 18px; margin-left: 5px; }
@@ -112,5 +123,5 @@ h3 { color: var(--text); font-size: 20px; font-weight: 500; line-height: 1.4; le
   .page { max-width: none; padding: 0; }
   .intro, .section { padding-block: 20px; }
   .intro-bio { color: #333; }
-  .project, .writing-item { break-inside: avoid; }
+  .project, .featured-project, .writing-item { break-inside: avoid; }
 }

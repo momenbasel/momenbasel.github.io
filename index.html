@@ -14,7 +14,7 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=89fa8ecd7b">
   <link rel="preload" href="/assets/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=7ea5c9f9b0">
+  <link rel="stylesheet" href="/styles.css?v=15c026925a">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Moamen Basel">
   <meta property="og:locale" content="en_US">
@@ -107,8 +107,8 @@
           <h1 id="intro-title">Moamen Basel</h1>
           <img class="avatar" src="/assets/avatar.webp" alt="Moamen Basel" width="64" height="64">
         </div>
-        <p class="intro-bio">Security engineer building open-source tools for offensive security and automation.</p>
-        <p class="intro-note">Outside security work, I build native Mac apps.</p>
+        <p class="intro-bio">I'm a security engineer. I build tools for finding exposed secrets, and open-source apps for the Mac.</p>
+        <p id="consultancy" class="intro-note">Penetration testing and vulnerability research at <a href="https://greycorelabs.com/">GreyCore Labs <span aria-hidden="true">↗</span></a></p>
         <nav class="intro-links" aria-label="Profiles and email">
           <a href="https://github.com/momenbasel">GitHub <span aria-hidden="true">↗</span></a>
           <a href="https://www.linkedin.com/in/momenbasel/">LinkedIn <span aria-hidden="true">↗</span></a>
@@ -118,58 +118,72 @@
 
       <section id="projects" class="section" aria-labelledby="projects-title">
         <div class="section-heading">
-          <h2 id="projects-title">Projects</h2>
+          <h2 id="projects-title">Selected work</h2>
           <a class="section-link" href="https://github.com/momenbasel">All repositories <span aria-hidden="true">↗</span></a>
         </div>
+        <article class="featured-project" aria-labelledby="keyfinder-title">
+          <div class="featured-copy">
+            <h3 id="keyfinder-title">keyFinder</h3>
+            <p class="featured-summary">Find exposed API keys and tokens as you browse.</p>
+            <p class="project-detail">Inspects scripts, browser storage, and network responses in Chrome and Firefox.</p>
+            <nav class="project-links" aria-label="keyFinder links">
+              <a href="https://chromewebstore.google.com/detail/keyfinder/oogbljkilkfgdlkbmajlolpanilnnkim">Chrome <span aria-hidden="true">↗</span></a>
+              <a href="https://addons.mozilla.org/en-US/firefox/addon/keyfinder-original/">Firefox <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/momenbasel/keyFinder">Source <span aria-hidden="true">↗</span></a>
+            </nav>
+          </div>
+          <a class="project-preview" href="/assets/keyfinder.webp" aria-label="View keyFinder screenshot at full size">
+            <img src="/assets/keyfinder.webp" alt="keyFinder dashboard showing sample findings grouped by severity, provider, and source." width="1280" height="800" loading="lazy" decoding="async">
+          </a>
+        </article>
+        <article class="featured-project" aria-labelledby="puremac-title">
+          <div class="featured-copy">
+            <h3 id="puremac-title">PureMac</h3>
+            <p class="featured-summary">Open-source Mac cleanup and maintenance.</p>
+            <p class="project-detail">Native SwiftUI. Duplicate files are matched with SHA-256 and verified again before removal.</p>
+            <nav class="project-links" aria-label="PureMac links">
+              <a href="/PureMac/">Explore PureMac <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/momenbasel/PureMac">Source <span aria-hidden="true">↗</span></a>
+            </nav>
+          </div>
+          <a class="project-preview" href="/assets/puremac.webp" aria-label="View PureMac screenshot at full size">
+            <img src="/assets/puremac.webp" alt="PureMac Smart Care interface with storage usage, cleanup, and app management tools." width="1280" height="846" loading="lazy" decoding="async">
+          </a>
+        </article>
+        <p class="index-heading">More projects</p>
         <div class="project-list">
-          <a class="project" href="https://github.com/momenbasel/keyFinder">
-            <div class="project-title"><h3>keyFinder</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">Security</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Find exposed API keys and tokens while you browse. A Chrome and Firefox extension with more than 80 detection patterns.</p>
-          </a>
-          <a class="project" href="https://github.com/momenbasel/PureMac">
-            <div class="project-title"><h3>PureMac</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">macOS</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Open-source Mac cleanup and maintenance. Native SwiftUI, with no telemetry.</p>
-          </a>
           <a class="project" href="https://github.com/momenbasel/Phosphor">
-            <div class="project-title"><h3>Phosphor</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">macOS</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>An iPhone and iPad manager for Mac. Browse local backups, export messages, and extract photos.</p>
+            <div class="project-title"><h3>Phosphor</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>iPhone backups and messages on Mac.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://www.jmacy.xyz/">
-            <div class="project-title"><h3>JMacy</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">macOS</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>A native Mac download manager with parallel downloads, browser capture, and torrent support.</p>
+            <div class="project-title"><h3>JMacy</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Downloads and torrents, native to Mac.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/vulnhawk">
-            <div class="project-title"><h3>VulnHawk</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">Security</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Code security scanning that runs in GitHub Actions.</p>
+            <div class="project-title"><h3>VulnHawk</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Code security checks in GitHub Actions.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/AutoWIFI">
-            <div class="project-title"><h3>AutoWIFI</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">Security</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Wireless penetration testing automation for authorized assessments.</p>
+            <div class="project-title"><h3>AutoWIFI</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Automation for authorized Wi-Fi tests.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/malware-check">
-            <div class="project-title"><h3>malware-check</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">Security</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Static and dynamic analysis of suspicious code and binaries.</p>
+            <div class="project-title"><h3>malware-check</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Static and dynamic malware analysis.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/ConsoleMini">
-            <div class="project-title"><h3>ConsoleMini</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">macOS</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>A living-room game launcher for the Mac mini, built with Electron and React.</p>
+            <div class="project-title"><h3>ConsoleMini</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>A retro-console launcher for Mac.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/subScreen">
-            <div class="project-title"><h3>subScreen</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">Security</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>Bulk screenshots of web hosts for visual reconnaissance.</p>
+            <div class="project-title"><h3>subScreen</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Website screenshots for reconnaissance.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://github.com/momenbasel/FastRecvSMS">
-            <div class="project-title"><h3>FastRecvSMS</h3><span class="leader" aria-hidden="true"></span><span class="project-kind">CLI</span><span class="external" aria-hidden="true">↗</span></div>
-            <p>A command-line client for temporary-number and SMS providers.</p>
+            <div class="project-title"><h3>FastRecvSMS</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Temporary SMS numbers from the CLI.</p><span class="external" aria-hidden="true">↗</span>
           </a>
-        </div>
-      </section>
-
-      <section id="consultancy" class="section consultancy" aria-labelledby="consultancy-title">
-        <h2 id="consultancy-title">GreyCore Labs</h2>
-        <div class="consultancy-copy">
-          <p>My offensive security consultancy. Web and application penetration testing, vulnerability research, and red team engagements.</p>
-          <a class="inline-link" href="https://greycorelabs.com/">Visit GreyCore Labs <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
@@ -180,18 +194,15 @@
         </div>
         <div class="writing-list">
           <a class="writing-item" href="https://medium.com/@momenbasel/from-parameter-pollution-to-xss-d095e13be060">
-            <span class="writing-type">Research</span>
-            <div><h3>From Parameter Pollution to XSS</h3><p>A write-up tracing parameter pollution to cross-site scripting.</p></div>
+            <div><h3>From Parameter Pollution to XSS</h3><p>Tracing parameter pollution to cross-site scripting.</p></div>
             <span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="writing-item" href="/htb-writeups/">
-            <span class="writing-type">Walkthroughs</span>
-            <div><h3>Hack The Box writeups</h3><p>Retired machines, challenges, and the techniques used to solve them.</p></div>
+            <div><h3>Hack The Box writeups</h3><p>Retired machines and the techniques used to solve them.</p></div>
             <span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="writing-item" href="https://cryptoinbrief.xyz/">
-            <span class="writing-type">Guides</span>
-            <div><h3>Crypto in Brief</h3><p>Interactive explanations of cryptography and blockchain systems.</p></div>
+            <div><h3>Crypto in Brief</h3><p>Cryptography and blockchain, explained interactively.</p></div>
             <span class="external" aria-hidden="true">↗</span>
           </a>
         </div>
