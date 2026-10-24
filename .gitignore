@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+*.log
+/.codebase-memory/
+/oldchat.txt
+/CODEX-HANDOFF.md
+/qa-artifacts/
+/_qa/
+/test-results/
+/playwright-report/
