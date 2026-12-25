@@ -14,7 +14,8 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=89fa8ecd7b">
   <link rel="preload" href="/assets/cormorant-garamond-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=15c026925a">
+  <link rel="stylesheet" href="/styles.css?v=8c61e447b8">
+  <script defer src="/preview.js?v=fd89464bcd"></script>
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Moamen Basel">
   <meta property="og:locale" content="en_US">
@@ -143,6 +144,7 @@
             <p class="project-detail">Native SwiftUI. Duplicate files are matched with SHA-256 and verified again before removal.</p>
             <nav class="project-links" aria-label="PureMac links">
               <a href="/PureMac/">Explore PureMac <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/momenbasel/PureMac/releases/latest">Latest release <span aria-hidden="true">↗</span></a>
               <a href="https://github.com/momenbasel/PureMac">Source <span aria-hidden="true">↗</span></a>
             </nav>
           </div>
@@ -155,6 +157,14 @@
           <a class="project" href="https://github.com/momenbasel/Phosphor">
             <div class="project-title"><h3>Phosphor</h3><span class="leader" aria-hidden="true"></span></div>
             <p>iPhone backups and messages on Mac.</p><span class="external" aria-hidden="true">↗</span>
+          </a>
+          <a class="project" href="https://github.com/momenbasel/purefence">
+            <div class="project-title"><h3>PureFence</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>An application firewall for macOS.</p><span class="external" aria-hidden="true">↗</span>
+          </a>
+          <a class="project" href="https://github.com/momenbasel/pesty">
+            <div class="project-title"><h3>Pesty</h3><span class="leader" aria-hidden="true"></span></div>
+            <p>Clipboard history in a color-coded strip on Mac.</p><span class="external" aria-hidden="true">↗</span>
           </a>
           <a class="project" href="https://www.jmacy.xyz/">
             <div class="project-title"><h3>JMacy</h3><span class="leader" aria-hidden="true"></span></div>
@@ -220,5 +230,13 @@
       <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
     </footer>
   </div>
+  <dialog class="preview-dialog" id="preview-dialog" aria-labelledby="preview-title">
+    <form method="dialog">
+      <h2 id="preview-title">Project preview</h2>
+      <a>Open original</a>
+      <button autofocus>Close</button>
+    </form>
+    <img alt="">
+  </dialog>
 </body>
 </html>
