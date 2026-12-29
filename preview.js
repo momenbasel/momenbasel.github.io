@@ -3,7 +3,9 @@
   if (typeof dialog?.showModal !== 'function') return;
 
   const title = dialog.querySelector('h2');
-  const image = dialog.querySelector('img');
+  const image = new Image();
+  image.alt = '';
+  dialog.append(image);
   const original = dialog.querySelector('a');
   document.querySelectorAll('.project-preview').forEach(link => {
     const name = link.closest('article').querySelector('h3').textContent;
